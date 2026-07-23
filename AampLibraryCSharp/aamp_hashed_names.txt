@@ -17771,6 +17771,8 @@ Far_Enemy_Dragon_Eye_Ice_Alb
 Far_Enemy_Dragon_Eye_Ice_Emm
 Far_Enemy_Dragon_Grudge_Body_Alb
 Far_Enemy_Dragon_Ice_Body_Alb
+farFadeStart
+farFadeEnd
 FarFriendDecayRate
 FarFriendDist
 FarFriendFriendlyDist
