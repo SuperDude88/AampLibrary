@@ -11992,6 +11992,10 @@ depth_convolve_max
 Depth_Depth
 depth_filter_linear
 depth_gain
+depth_gain_start
+depth_gain_end
+depth_gain_value
+depth_gain_value_start
 DepthGiveUp
 depth_hit_begin_dst
 depth_hit_end_thre
@@ -12007,6 +12011,10 @@ depth_min_max_thre
 DepthOfField
 DepthOfFieldObj
 depth_offset
+depth_offset_start
+depth_offset_end
+depth_offset_value
+depth_offset_value_start
 DepthOffset
 depth_raw
 depth_reduce
@@ -14300,7 +14308,9 @@ enableDeactivation
 enable_debug_draw
 enableDeprecatedWelding
 enable_depth_clamp
+enable_depth_gain
 enable_depth_min_max
+enable_depth_offset
 enable_diffuse
 enable_diffuse_map_id
 enable_dist_attn
@@ -14387,6 +14397,7 @@ EnableSetBasePositonByActor
 enable_shadow
 EnableShadowCtx
 enable_shadow_z_bias
+enable_shaft_d
 enable_sh_index_u16
 enableSimplification
 enableSimulationIslands
@@ -17929,6 +17940,7 @@ FinalComplete
 finalCosts
 final_edge
 finalFaceKey
+finalgather
 FinalImage
 FinalizeGamble
 Finalize_Npc_MiniGame_Golf
@@ -45546,6 +45558,15 @@ shadowTangents
 shadow_unit_%d
 shaft_
 shaft_d
+shaft_d_start
+shaft_d_end
+shaft_d_value
+shaft_d_value_start
+shaft_expand
+shaft_finalgather
+shaft_intensity
+shaft_threshhold
+shaft_threshold_range
 %s_Hair_Color
 shake
 Shake
@@ -50020,9 +50041,11 @@ THREECOMP40
 THREECOMP48
 ThreeTree_Finish
 ThreeTree_Ready
+threshhold
 threshhold_balance
 threshold
 Threshold
+threshold_range
 ThresholdAngleDiffCoeff
 ThresholdForEat
 ThrottleOff
