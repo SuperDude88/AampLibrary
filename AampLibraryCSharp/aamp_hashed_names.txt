@@ -53251,7 +53251,15 @@ vignetting_blend
 vignetting_blur
 vignetting_color
 vignetting_shape_0
+vignetting_shape_0_type
+vignetting_shape_0_range
+vignetting_shape_0_scale
+vignetting_shape_0_trans
 vignetting_shape_1
+vignetting_shape_1_type
+vignetting_shape_1_range
+vignetting_shape_1_scale
+vignetting_shape_1_trans
 Village, Hatago, Dungeon, Tower, StartPoint, CheckPoint, Castle, RemainsElectric, RemainsFire, RemainsWater, RemainsWind, ShopYadoya, ShopBougu, ShopYorozu, ShopColor, ShopJewel, Labo, Korok, Horse, YunBo, WolfLink, Challenge, PointGuide, MapName, DeathPlace, Player, Guardian, MapStamp00, MapStamp01, MapStamp02, MapStamp03, MapStamp04, MapStamp05, MapStamp06, MapStamp07, MapStamp08, MapStamp09, MapPinRed, MapPinBlue, MapPinYellow, MapPinGreen, MapPinPurple, None
 Village, Hatago, Dungeon, Tower, StartPoint, CheckPoint, Castle, Remains, Shop, Labo, Korok, Horse, YunBo, WolfLink, Challenge, PointGuide, MapName, DeathPlace, Player, Guardian, MapStamp, MapPin, None
 Villager
