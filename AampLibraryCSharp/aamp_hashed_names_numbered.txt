@@ -33,6 +33,7 @@ b_%d
 Blade%d.
 BlendMode%d
 BlurReduce%d
+blur_%d
 BodyParam_%d
 bone_%d
 Btn%d
@@ -45,6 +46,7 @@ CenterPosAlphaRate%d
 CenterPos%d
 CenterPosScalingPow%d
 CenterPosScalingRate%d
+change_format_%d
 ChargeLv%d
 cJobQueueType_CalcDL%d
 ClimateDefines_%d
@@ -56,6 +58,8 @@ CoBodyName%d
 CollisionInfo_%d
 color%d
 Color%d
+color_correction_%d
+color_drift_%d
 ColorReduce%d
 config_%02d
 connection_curve_%d
@@ -98,6 +102,7 @@ EnvPalette_CdanAddFog%d
 EnvPalette_%d
 EquipItem%d
 ExcludeAtkName%d
+expand_%d
 EyeSet_%02d
 eZl%u
 Fairy_%02d
@@ -262,6 +267,7 @@ T_IconCrossKey_%02d
 T_IconPlusMinus_%02d
 tool%d
 T_PlusMinus_%02d
+trimming_%d
 _%u
 -%u
 unit_%d
