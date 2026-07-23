@@ -19707,11 +19707,14 @@ fvmb
 FWAT
 FWT
 fxaa
+fxaa_alpha_out
 fxaa_coloronly
 fxaa_debug
 fxaa_detect_edge_qa
+fxaa_edge_threshold_scale
 fxaa_fetcht_qa
 fxaa_luma
+fxaa_luma_coeff
 fxaa_reprojection
 fxaa_reprojection_move_limit
 FXAA_TYPE
